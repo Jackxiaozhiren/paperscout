@@ -1,0 +1,2562 @@
+{
+ "meta": {
+  "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+  "count": 178955,
+  "db_response_time_ms": 109,
+  "page": 1,
+  "per_page": 5,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get works since 2020-01-01 with (retrieval augmented generation) in the title, abstract, or full text where type is ([article](article) or [conference-paper](conference-paper) or [preprint](preprint))",
+   "x_new_oql": "get works since 2020-01-01 with (retrieval augmented generation) in the title, abstract, or full text where type is ([article](article) or [conference-paper](conference-paper) or [preprint](preprint))",
+   "oqo": {
+    "get_rows": "works",
+    "filter_rows": [
+     {
+      "column_id": "from_publication_date",
+      "value": "2020-01-01"
+     },
+     {
+      "column_id": "fulltext.search",
+      "value": "retrieval augmented generation",
+      "operator": "has"
+     },
+     {
+      "join": "or",
+      "filters": [
+       {
+        "column_id": "type",
+        "value": "article"
+       },
+       {
+        "column_id": "type",
+        "value": "conference-paper"
+       },
+       {
+        "column_id": "type",
+        "value": "preprint"
+       }
+      ]
+     }
+    ]
+   },
+   "url": "/works?filter=from_publication_date:2020-01-01,fulltext.search:retrieval augmented generation,type:article|conference-paper|preprint&per_page=5",
+   "order": "best matches first",
+   "order_default": true
+  },
+  "cost_usd": 0.001
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W4389519118",
+   "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.495",
+   "display_name": "Active Retrieval Augmented Generation",
+   "publication_year": 2023,
+   "cited_by_count": 2027,
+   "referenced_works": [
+    "https://openalex.org/W2154652894",
+    "https://openalex.org/W2612431505",
+    "https://openalex.org/W2898875342",
+    "https://openalex.org/W2912924812",
+    "https://openalex.org/W2950681488",
+    "https://openalex.org/W2962985038",
+    "https://openalex.org/W2970476646",
+    "https://openalex.org/W2988841832",
+    "https://openalex.org/W2991382858",
+    "https://openalex.org/W3007672467",
+    "https://openalex.org/W3008686018",
+    "https://openalex.org/W3015883388",
+    "https://openalex.org/W3021338988",
+    "https://openalex.org/W3039017601",
+    "https://openalex.org/W3083410900",
+    "https://openalex.org/W3098425262",
+    "https://openalex.org/W3115947671",
+    "https://openalex.org/W3134521268",
+    "https://openalex.org/W3142525300",
+    "https://openalex.org/W3159959439",
+    "https://openalex.org/W3166576616",
+    "https://openalex.org/W3173343821",
+    "https://openalex.org/W3176182290",
+    "https://openalex.org/W3176503701",
+    "https://openalex.org/W3185341429",
+    "https://openalex.org/W3199958362",
+    "https://openalex.org/W4221152111",
+    "https://openalex.org/W4221161695",
+    "https://openalex.org/W4224308101",
+    "https://openalex.org/W4226082499",
+    "https://openalex.org/W4226209916",
+    "https://openalex.org/W4226227340",
+    "https://openalex.org/W4226278401",
+    "https://openalex.org/W4229005866",
+    "https://openalex.org/W4252076394",
+    "https://openalex.org/W4285429195",
+    "https://openalex.org/W4297899309",
+    "https://openalex.org/W4298186941",
+    "https://openalex.org/W4301243929",
+    "https://openalex.org/W4302305884",
+    "https://openalex.org/W4303441863",
+    "https://openalex.org/W4304195432",
+    "https://openalex.org/W4309955236",
+    "https://openalex.org/W4313304293",
+    "https://openalex.org/W4322718191",
+    "https://openalex.org/W4322718421",
+    "https://openalex.org/W4327810158",
+    "https://openalex.org/W4362515116",
+    "https://openalex.org/W4364384032",
+    "https://openalex.org/W4377142519",
+    "https://openalex.org/W4378508578",
+    "https://openalex.org/W4385565351",
+    "https://openalex.org/W4385570777",
+    "https://openalex.org/W4385571271",
+    "https://openalex.org/W4385572464",
+    "https://openalex.org/W4385572754",
+    "https://openalex.org/W4385573021",
+    "https://openalex.org/W4385573898",
+    "https://openalex.org/W4388778348",
+    "https://openalex.org/W4389519225",
+    "https://openalex.org/W4389520103",
+    "https://openalex.org/W4389523693",
+    "https://openalex.org/W4401042773",
+    "https://openalex.org/W7133214447",
+    "https://openalex.org/W7133224126"
+   ],
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5043295774",
+      "display_name": "Zhengbao Jiang",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-0315-6727",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-0315-6727"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I74973139",
+       "display_name": "Carnegie Mellon University",
+       "ror": "https://ror.org/05x2bcf33",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zhengbao Jiang",
+     "raw_affiliation_strings": [
+      "Language Technologies Institute, Carnegie Mellon University"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University",
+       "institution_ids": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5038743835",
+      "display_name": "Frank F. Xu",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-9662-7582",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-9662-7582"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I74973139",
+       "display_name": "Carnegie Mellon University",
+       "ror": "https://ror.org/05x2bcf33",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Frank Xu",
+     "raw_affiliation_strings": [
+      "Language Technologies Institute, Carnegie Mellon University"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University",
+       "institution_ids": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5060885692",
+      "display_name": "Luyu Gao",
+      "type": null,
+      "orcid": "https://orcid.org/0009-0006-5806-3022",
+      "observed_orcids": [
+       "https://orcid.org/0009-0006-5806-3022"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I74973139",
+       "display_name": "Carnegie Mellon University",
+       "ror": "https://ror.org/05x2bcf33",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Luyu Gao",
+     "raw_affiliation_strings": [
+      "Language Technologies Institute, Carnegie Mellon University"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University",
+       "institution_ids": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5020049212",
+      "display_name": "Zhiqing Sun",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-1933-496X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1933-496X"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I74973139",
+       "display_name": "Carnegie Mellon University",
+       "ror": "https://ror.org/05x2bcf33",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zhiqing Sun",
+     "raw_affiliation_strings": [
+      "Language Technologies Institute, Carnegie Mellon University"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University",
+       "institution_ids": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5037327117",
+      "display_name": "Qian Liu",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-3162-935X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-3162-935X",
+       "https://orcid.org/0009-0007-2671-7498"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Qian Liu",
+     "raw_affiliation_strings": [
+      "Sea AI Lab 3 FAIR, Meta"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Sea AI Lab 3 FAIR, Meta",
+       "institution_ids": []
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5022730878",
+      "display_name": "Jane Dwivedi-Yu",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Jane Dwivedi-Yu",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5041434096",
+      "display_name": "Yiming Yang",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0003-1359-0364",
+      "observed_orcids": [
+       "https://orcid.org/0000-0003-1359-0364",
+       "https://orcid.org/0009-0000-3406-7252",
+       "https://orcid.org/0009-0008-4425-3356"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I74973139",
+       "display_name": "Carnegie Mellon University",
+       "ror": "https://ror.org/05x2bcf33",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Yiming Yang",
+     "raw_affiliation_strings": [
+      "Language Technologies Institute, Carnegie Mellon University"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University",
+       "institution_ids": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5009879041",
+      "display_name": "Jamie Callan",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-1211-7754",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1211-7754"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I74973139",
+       "display_name": "Carnegie Mellon University",
+       "ror": "https://ror.org/05x2bcf33",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Jamie Callan",
+     "raw_affiliation_strings": [
+      "Language Technologies Institute, Carnegie Mellon University"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University",
+       "institution_ids": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5068811427",
+      "display_name": "Graham Neubig",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-2072-3789",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-2072-3789"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I74973139",
+       "display_name": "Carnegie Mellon University",
+       "ror": "https://ror.org/05x2bcf33",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Graham Neubig",
+     "raw_affiliation_strings": [
+      "Language Technologies Institute, Carnegie Mellon University"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Language Technologies Institute, Carnegie Mellon University",
+       "institution_ids": [
+        "https://openalex.org/I74973139"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.18653/v1/2023.emnlp-main.495",
+    "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.495",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.18653/v1/2023.emnlp-main.495",
+    "pdf_url": "https://aclanthology.org/2023.emnlp-main.495.pdf",
+    "source": {
+     "id": "https://openalex.org/S4363608991",
+     "display_name": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310320244",
+     "host_organization_name": "Association for Computational Linguistics",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320244"
+     ],
+     "host_organization_lineage_names": [
+      "Association for Computational Linguistics"
+     ],
+     "type": "conference"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+    "raw_type": "proceedings-article"
+   },
+   "abstract_inverted_index": {
+    "Despite": [
+     0
+    ],
+    "the": [
+     1,
+     54,
+     100,
+     103,
+     122,
+     142,
+     172
+    ],
+    "remarkable": [
+     2
+    ],
+    "ability": [
+     3
+    ],
+    "of": [
+     4,
+     66,
+     85,
+     102,
+     121,
+     174
+    ],
+    "large": [
+     5
+    ],
+    "language": [
+     6
+    ],
+    "models": [
+     7
+    ],
+    "(LMs)": [
+     8
+    ],
+    "to": [
+     9,
+     18,
+     97,
+     125,
+     136,
+     140
+    ],
+    "comprehend": [
+     10
+    ],
+    "and": [
+     11,
+     20,
+     95
+    ],
+    "generate": [
+     12
+    ],
+    "language,": [
+     13
+    ],
+    "they": [
+     14
+    ],
+    "have": [
+     15
+    ],
+    "a": [
+     16,
+     44,
+     82,
+     113,
+     119,
+     134
+    ],
+    "tendency": [
+     17
+    ],
+    "hallucinate": [
+     19
+    ],
+    "create": [
+     21
+    ],
+    "factually": [
+     22
+    ],
+    "inaccurate": [
+     23
+    ],
+    "output.": [
+     24
+    ],
+    "Augmenting": [
+     25
+    ],
+    "LMs": [
+     26,
+     42
+    ],
+    "by": [
+     27
+    ],
+    "retrieving": [
+     28
+    ],
+    "information": [
+     29,
+     50,
+     72
+    ],
+    "from": [
+     30
+    ],
+    "external": [
+     31
+    ],
+    "knowledge": [
+     32
+    ],
+    "resources": [
+     33
+    ],
+    "is": [
+     34,
+     57,
+     75,
+     130
+    ],
+    "one": [
+     35
+    ],
+    "promising": [
+     36
+    ],
+    "solution.": [
+     37
+    ],
+    "Most": [
+     38
+    ],
+    "existing": [
+     39
+    ],
+    "retrieval": [
+     40,
+     87
+    ],
+    "augmented": [
+     41,
+     88,
+     110
+    ],
+    "employ": [
+     43
+    ],
+    "retrieve-and-generate": [
+     45
+    ],
+    "setup": [
+     46
+    ],
+    "that": [
+     47,
+     91
+    ],
+    "only": [
+     48
+    ],
+    "retrieves": [
+     49
+    ],
+    "once": [
+     51
+    ],
+    "based": [
+     52
+    ],
+    "on": [
+     53,
+     168
+    ],
+    "input.": [
+     55
+    ],
+    "This": [
+     56
+    ],
+    "limiting,": [
+     58
+    ],
+    "however,": [
+     59
+    ],
+    "in": [
+     60
+    ],
+    "more": [
+     61
+    ],
+    "general": [
+     62
+    ],
+    "scenarios": [
+     63
+    ],
+    "involving": [
+     64
+    ],
+    "generation": [
+     65,
+     74,
+     111,
+     160
+    ],
+    "long": [
+     67
+    ],
+    "texts,": [
+     68
+    ],
+    "where": [
+     69
+    ],
+    "continually": [
+     70
+    ],
+    "gathering": [
+     71
+    ],
+    "throughout": [
+     73
+    ],
+    "essential.": [
+     76
+    ],
+    "In": [
+     77
+    ],
+    "this": [
+     78
+    ],
+    "work,": [
+     79
+    ],
+    "we": [
+     80
+    ],
+    "provide": [
+     81
+    ],
+    "generalized": [
+     83
+    ],
+    "view": [
+     84
+    ],
+    "active": [
+     86
+    ],
+    "generation,": [
+     89
+    ],
+    "methods": [
+     90
+    ],
+    "actively": [
+     92
+    ],
+    "decide": [
+     93
+    ],
+    "when": [
+     94
+    ],
+    "what": [
+     96
+    ],
+    "retrieve": [
+     98,
+     137
+    ],
+    "across": [
+     99
+    ],
+    "course": [
+     101
+    ],
+    "generation.": [
+     104
+    ],
+    "We": [
+     105,
+     149
+    ],
+    "propose": [
+     106
+    ],
+    "Forward-Looking": [
+     107
+    ],
+    "Active": [
+     108
+    ],
+    "REtrieval": [
+     109
+    ],
+    "(FLARE),": [
+     112
+    ],
+    "generic": [
+     114
+    ],
+    "method": [
+     115
+    ],
+    "which": [
+     116,
+     129
+    ],
+    "iteratively": [
+     117
+    ],
+    "uses": [
+     118
+    ],
+    "prediction": [
+     120
+    ],
+    "upcoming": [
+     123
+    ],
+    "sentence": [
+     124,
+     143
+    ],
+    "anticipate": [
+     126
+    ],
+    "future": [
+     127
+    ],
+    "content,": [
+     128
+    ],
+    "then": [
+     131
+    ],
+    "utilized": [
+     132
+    ],
+    "as": [
+     133
+    ],
+    "query": [
+     135
+    ],
+    "relevant": [
+     138
+    ],
+    "documents": [
+     139
+    ],
+    "regenerate": [
+     141
+    ],
+    "if": [
+     144
+    ],
+    "it": [
+     145
+    ],
+    "contains": [
+     146
+    ],
+    "low-confidence": [
+     147
+    ],
+    "tokens.": [
+     148
+    ],
+    "test": [
+     150
+    ],
+    "FLARE": [
+     151,
+     162
+    ],
+    "along": [
+     152
+    ],
+    "with": [
+     153
+    ],
+    "baselines": [
+     154
+    ],
+    "comprehensively": [
+     155
+    ],
+    "over": [
+     156
+    ],
+    "4": [
+     157
+    ],
+    "long-form": [
+     158
+    ],
+    "knowledge-intensive": [
+     159
+    ],
+    "tasks/datasets.": [
+     161
+    ],
+    "achieves": [
+     163
+    ],
+    "superior": [
+     164
+    ],
+    "or": [
+     165
+    ],
+    "competitive": [
+     166
+    ],
+    "performance": [
+     167
+    ],
+    "all": [
+     169
+    ],
+    "tasks,": [
+     170
+    ],
+    "demonstrating": [
+     171
+    ],
+    "effectiveness": [
+     173
+    ],
+    "our": [
+     175
+    ],
+    "method.": [
+     176
+    ]
+   },
+   "type": "conference-paper",
+   "ids": {
+    "openalex": "https://openalex.org/W4389519118",
+    "doi": "https://doi.org/10.18653/v1/2023.emnlp-main.495",
+    "arxiv": "https://arxiv.org/abs/2305.06983"
+   },
+   "concepts": [
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.6052905917167664
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.4212720990180969
+    },
+    {
+     "id": "https://openalex.org/C204321447",
+     "wikidata": "https://www.wikidata.org/wiki/Q30642",
+     "display_name": "Natural language processing",
+     "level": 1,
+     "score": 0.40036648511886597
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4410705984",
+   "doi": "https://doi.org/10.18653/2026.findings-aacl.151",
+   "display_name": "Corrective Retrieval Augmented Generation",
+   "publication_year": 2026,
+   "cited_by_count": 826,
+   "referenced_works": [
+    "https://openalex.org/W2889787757",
+    "https://openalex.org/W2981852735",
+    "https://openalex.org/W3034671305",
+    "https://openalex.org/W3098425262",
+    "https://openalex.org/W3126311744",
+    "https://openalex.org/W3155807546",
+    "https://openalex.org/W3186138538",
+    "https://openalex.org/W3190126809",
+    "https://openalex.org/W4224308101",
+    "https://openalex.org/W4225933709",
+    "https://openalex.org/W4226017874",
+    "https://openalex.org/W4226069413",
+    "https://openalex.org/W4287889327",
+    "https://openalex.org/W4304195432",
+    "https://openalex.org/W4309674289",
+    "https://openalex.org/W4319049323",
+    "https://openalex.org/W4320813768",
+    "https://openalex.org/W4321524280",
+    "https://openalex.org/W4322718191",
+    "https://openalex.org/W4327810158",
+    "https://openalex.org/W4363675974",
+    "https://openalex.org/W4377121468",
+    "https://openalex.org/W4384392932",
+    "https://openalex.org/W4384918448",
+    "https://openalex.org/W4385570777",
+    "https://openalex.org/W4387355694",
+    "https://openalex.org/W4387800173",
+    "https://openalex.org/W4389518901",
+    "https://openalex.org/W4389519118",
+    "https://openalex.org/W4389519598",
+    "https://openalex.org/W4389523957",
+    "https://openalex.org/W4390602555",
+    "https://openalex.org/W4392669753",
+    "https://openalex.org/W4392678293",
+    "https://openalex.org/W4392930030",
+    "https://openalex.org/W4395064688",
+    "https://openalex.org/W4401042753",
+    "https://openalex.org/W4402670429",
+    "https://openalex.org/W4402670862",
+    "https://openalex.org/W4407831980",
+    "https://openalex.org/W4412158322",
+    "https://openalex.org/W4415797504",
+    "https://openalex.org/W4417100168",
+    "https://openalex.org/W7119523234",
+    "https://openalex.org/W7127612489",
+    "https://openalex.org/W7133211372",
+    "https://openalex.org/W7133214447",
+    "https://openalex.org/W7133220558",
+    "https://openalex.org/W7165385035"
+   ],
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5111122150",
+      "display_name": "Shi-Qi Yan",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I126520041",
+       "display_name": "University of Science and Technology of China",
+       "ror": "https://ror.org/04c4dkn09",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I126520041",
+        "https://openalex.org/I19820366"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Shi-Qi Yan",
+     "raw_affiliation_strings": [
+      "National Engineering Research Center of Speech and Language Information Processing , University of Science and Technology of China , Hefei , China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "National Engineering Research Center of Speech and Language Information Processing , University of Science and Technology of China , Hefei , China",
+       "institution_ids": [
+        "https://openalex.org/I126520041"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5005572782",
+      "display_name": "Jia-Chen Gu",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-8801-1438",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8801-1438"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I161318765",
+       "display_name": "University of California, Los Angeles",
+       "ror": "https://ror.org/046rm7j60",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I161318765"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Jia-Chen Gu",
+     "raw_affiliation_strings": [
+      "Department of Computer Science , University of California , Los Angeles"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Department of Computer Science , University of California , Los Angeles",
+       "institution_ids": [
+        "https://openalex.org/I161318765"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5100808578",
+      "display_name": "Yun Zhu",
+      "type": null,
+      "orcid": null,
+      "observed_orcids": []
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I4210090411",
+       "display_name": "Google DeepMind (United Kingdom)",
+       "ror": "https://ror.org/00971b260",
+       "country_code": "GB",
+       "type": "company",
+       "lineage": [
+        "https://openalex.org/I4210090411",
+        "https://openalex.org/I4210128969"
+       ]
+      }
+     ],
+     "countries": [
+      "GB"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Yun Zhu",
+     "raw_affiliation_strings": [
+      "Google DeepMind"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Google DeepMind",
+       "institution_ids": [
+        "https://openalex.org/I4210090411"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5059767940",
+      "display_name": "Zhen-Hua Ling",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-7853-5273",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-7853-5273"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I126520041",
+       "display_name": "University of Science and Technology of China",
+       "ror": "https://ror.org/04c4dkn09",
+       "country_code": "CN",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I126520041",
+        "https://openalex.org/I19820366"
+       ]
+      }
+     ],
+     "countries": [
+      "CN"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zhen-Hua Ling",
+     "raw_affiliation_strings": [
+      "National Engineering Research Center of Speech and Language Information Processing , University of Science and Technology of China , Hefei , China"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "National Engineering Research Center of Speech and Language Information Processing , University of Science and Technology of China , Hefei , China",
+       "institution_ids": [
+        "https://openalex.org/I126520041"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.18653/2026.findings-aacl.151",
+    "doi": "https://doi.org/10.18653/2026.findings-aacl.151",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.18653/2026.findings-aacl.151",
+    "pdf_url": "https://aclanthology.org/2026.findings-aacl.151.pdf",
+    "source": null,
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Findings of the Association for Computational Linguistics: IJCNLP-AACL 2026",
+    "raw_type": "proceedings-article"
+   },
+   "abstract_inverted_index": {
+    "Large": [
+     0
+    ],
+    "language": [
+     1
+    ],
+    "models": [
+     2
+    ],
+    "(LLMs)": [
+     3
+    ],
+    "inevitably": [
+     4
+    ],
+    "exhibit": [
+     5
+    ],
+    "hallucinations": [
+     6
+    ],
+    "since": [
+     7
+    ],
+    "the": [
+     8,
+     18,
+     37,
+     46,
+     71,
+     135
+    ],
+    "accuracy": [
+     9
+    ],
+    "of": [
+     10,
+     39,
+     154
+    ],
+    "generated": [
+     11
+    ],
+    "texts": [
+     12
+    ],
+    "cannot": [
+     13
+    ],
+    "be": [
+     14,
+     147
+    ],
+    "secured": [
+     15
+    ],
+    "solely": [
+     16
+    ],
+    "by": [
+     17
+    ],
+    "parametric": [
+     19
+    ],
+    "knowledge": [
+     20,
+     114
+    ],
+    "they": [
+     21
+    ],
+    "encapsulate.": [
+     22
+    ],
+    "Although": [
+     23
+    ],
+    "retrieval-augmented": [
+     24
+    ],
+    "generation": [
+     25
+    ],
+    "(RAG)": [
+     26
+    ],
+    "is": [
+     27,
+     78
+    ],
+    "a": [
+     28,
+     86,
+     142,
+     151
+    ],
+    "practicable": [
+     29
+    ],
+    "complement": [
+     30
+    ],
+    "to": [
+     31,
+     107,
+     134
+    ],
+    "LLMs,": [
+     32
+    ],
+    "it": [
+     33,
+     138
+    ],
+    "relies": [
+     34
+    ],
+    "heavily": [
+     35
+    ],
+    "on": [
+     36,
+     158
+    ],
+    "relevance": [
+     38
+    ],
+    "retrieved": [
+     40,
+     129
+    ],
+    "documents,": [
+     41
+    ],
+    "raising": [
+     42
+    ],
+    "concerns": [
+     43
+    ],
+    "about": [
+     44
+    ],
+    "how": [
+     45
+    ],
+    "model": [
+     47
+    ],
+    "behaves": [
+     48
+    ],
+    "if": [
+     49
+    ],
+    "retrieval": [
+     50,
+     72,
+     121,
+     176
+    ],
+    "goes": [
+     51
+    ],
+    "wrong.": [
+     52
+    ],
+    "To": [
+     53
+    ],
+    "this": [
+     54
+    ],
+    "end,": [
+     55
+    ],
+    "we": [
+     56
+    ],
+    "propose": [
+     57
+    ],
+    "Corrective": [
+     58
+    ],
+    "Retrieval": [
+     59
+    ],
+    "Augmented": [
+     60
+    ],
+    "Generation": [
+     61
+    ],
+    "(CRAG),": [
+     62
+    ],
+    "an": [
+     63,
+     75
+    ],
+    "autonomous": [
+     64,
+     169
+    ],
+    "agent": [
+     65,
+     76
+    ],
+    "that": [
+     66,
+     80,
+     145,
+     162
+    ],
+    "dynamically": [
+     67,
+     90
+    ],
+    "corrects": [
+     68,
+     128
+    ],
+    "and": [
+     69,
+     83,
+     92,
+     104,
+     113,
+     119,
+     127,
+     175
+    ],
+    "refines": [
+     70,
+     126
+    ],
+    "content.": [
+     73,
+     122
+    ],
+    "Specifically,": [
+     74
+    ],
+    "core": [
+     77
+    ],
+    "introduced": [
+     79
+    ],
+    "perceives,": [
+     81
+    ],
+    "decides,": [
+     82
+    ],
+    "executes": [
+     84
+    ],
+    "in": [
+     85
+    ],
+    "closed": [
+     87
+    ],
+    "loop.": [
+     88
+    ],
+    "It": [
+     89
+    ],
+    "selects": [
+     91
+    ],
+    "orchestrates": [
+     93
+    ],
+    "tools,": [
+     94
+    ],
+    "including": [
+     95
+    ],
+    "internal": [
+     96
+    ],
+    "retrieval,": [
+     97
+    ],
+    "web": [
+     98
+    ],
+    "search,": [
+     99
+    ],
+    "keyword": [
+     100
+    ],
+    "evaluators,": [
+     101,
+     103,
+     106
+    ],
+    "semantic": [
+     102
+    ],
+    "LLM": [
+     105
+    ],
+    "perform": [
+     108
+    ],
+    "multi-dimensional": [
+     109
+    ],
+    "contextual": [
+     110
+    ],
+    "quality": [
+     111
+    ],
+    "evaluation": [
+     112
+    ],
+    "supplementation,": [
+     115
+    ],
+    "thereby": [
+     116
+    ],
+    "constructing": [
+     117
+    ],
+    "accurate": [
+     118
+    ],
+    "precise": [
+     120
+    ],
+    "Furthermore,": [
+     123
+    ],
+    "because": [
+     124
+    ],
+    "CRAG": [
+     125,
+     163
+    ],
+    "context": [
+     130,
+     177
+    ],
+    "without": [
+     131
+    ],
+    "requiring": [
+     132
+    ],
+    "modifications": [
+     133
+    ],
+    "underlying": [
+     136
+    ],
+    "system,": [
+     137
+    ],
+    "naturally": [
+     139
+    ],
+    "serves": [
+     140
+    ],
+    "as": [
+     141
+    ],
+    "plug-and-play": [
+     143
+    ],
+    "framework": [
+     144
+    ],
+    "can": [
+     146
+    ],
+    "seamlessly": [
+     148
+    ],
+    "integrated": [
+     149
+    ],
+    "with": [
+     150
+    ],
+    "wide": [
+     152
+    ],
+    "range": [
+     153
+    ],
+    "RAG-based": [
+     155
+    ],
+    "approaches.": [
+     156
+    ],
+    "Experiments": [
+     157
+    ],
+    "five": [
+     159
+    ],
+    "datasets": [
+     160
+    ],
+    "demonstrate": [
+     161
+    ],
+    "outperforms": [
+     164
+    ],
+    "previous": [
+     165
+    ],
+    "approaches,": [
+     166
+    ],
+    "while": [
+     167
+    ],
+    "its": [
+     168
+    ],
+    "decision-making": [
+     170
+    ],
+    "capabilities": [
+     171
+    ],
+    "improve": [
+     172
+    ],
+    "tool-calling": [
+     173
+    ],
+    "efficiency": [
+     174
+    ],
+    "quality.": [
+     178
+    ]
+   },
+   "type": "conference-paper",
+   "ids": {
+    "openalex": "https://openalex.org/W4410705984",
+    "doi": "https://doi.org/10.18653/2026.findings-aacl.151",
+    "arxiv": "https://arxiv.org/abs/2401.15884"
+   },
+   "concepts": [
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.4641730785369873
+    },
+    {
+     "id": "https://openalex.org/C23123220",
+     "wikidata": "https://www.wikidata.org/wiki/Q816826",
+     "display_name": "Information retrieval",
+     "level": 1,
+     "score": 0.4546109437942505
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4402670290",
+   "doi": "https://doi.org/10.18653/v1/2024.findings-acl.372",
+   "display_name": "Benchmarking Retrieval-Augmented Generation for Medicine",
+   "publication_year": 2024,
+   "cited_by_count": 978,
+   "referenced_works": [
+    "https://openalex.org/W1981208470",
+    "https://openalex.org/W2054070929",
+    "https://openalex.org/W2148972377",
+    "https://openalex.org/W2162965868",
+    "https://openalex.org/W2801930304",
+    "https://openalex.org/W2893364991",
+    "https://openalex.org/W2911489562",
+    "https://openalex.org/W2913352150",
+    "https://openalex.org/W2963341956",
+    "https://openalex.org/W2970482702",
+    "https://openalex.org/W2970986790",
+    "https://openalex.org/W3015883388",
+    "https://openalex.org/W3016913119",
+    "https://openalex.org/W3023035014",
+    "https://openalex.org/W3031200717",
+    "https://openalex.org/W3032816972",
+    "https://openalex.org/W3045321166",
+    "https://openalex.org/W3046375318",
+    "https://openalex.org/W3098425262",
+    "https://openalex.org/W3118668786",
+    "https://openalex.org/W3121904249",
+    "https://openalex.org/W3162922479",
+    "https://openalex.org/W3174489133",
+    "https://openalex.org/W3180230246",
+    "https://openalex.org/W3198080531",
+    "https://openalex.org/W3214646361",
+    "https://openalex.org/W4221149706",
+    "https://openalex.org/W4221154592",
+    "https://openalex.org/W4226082499",
+    "https://openalex.org/W4252076394",
+    "https://openalex.org/W4297253404",
+    "https://openalex.org/W4309674289",
+    "https://openalex.org/W4320005767",
+    "https://openalex.org/W4320813768",
+    "https://openalex.org/W4321177655",
+    "https://openalex.org/W4322718191",
+    "https://openalex.org/W4360891289",
+    "https://openalex.org/W4361001766",
+    "https://openalex.org/W4377121468",
+    "https://openalex.org/W4378783233",
+    "https://openalex.org/W4381587418",
+    "https://openalex.org/W4384071683",
+    "https://openalex.org/W4384918448",
+    "https://openalex.org/W4385567522",
+    "https://openalex.org/W4385571331",
+    "https://openalex.org/W4385573338",
+    "https://openalex.org/W4385573561",
+    "https://openalex.org/W4387744047",
+    "https://openalex.org/W4388409299",
+    "https://openalex.org/W4388778348",
+    "https://openalex.org/W4389116614",
+    "https://openalex.org/W4389156617",
+    "https://openalex.org/W4389519118",
+    "https://openalex.org/W4389761608",
+    "https://openalex.org/W4389984066",
+    "https://openalex.org/W4390723197",
+    "https://openalex.org/W4391221150",
+    "https://openalex.org/W4391359289",
+    "https://openalex.org/W4391544808",
+    "https://openalex.org/W4391876619",
+    "https://openalex.org/W4392226889",
+    "https://openalex.org/W4392359953",
+    "https://openalex.org/W4394782456",
+    "https://openalex.org/W4400128031",
+    "https://openalex.org/W4404783225",
+    "https://openalex.org/W4406152279",
+    "https://openalex.org/W4409190866",
+    "https://openalex.org/W7054915730",
+    "https://openalex.org/W7133224126",
+    "https://openalex.org/W7133227069"
+   ],
+   "authorships": [
+    {
+     "author_position": "first",
+     "author": {
+      "id": "https://openalex.org/A5047322230",
+      "display_name": "Guangzhi Xiong",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-8049-5298",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-8049-5298"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1299303238",
+       "display_name": "National Institutes of Health",
+       "ror": "https://ror.org/01cwqze88",
+       "country_code": "US",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I1299022934",
+        "https://openalex.org/I1299303238"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I51556381",
+       "display_name": "University of Virginia",
+       "ror": "https://ror.org/0153tk833",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I51556381"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Guangzhi Xiong",
+     "raw_affiliation_strings": [
+      "Univeristy of Virginia ♡ National Library of Medicine , National Institutes of Health"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Univeristy of Virginia ♡ National Library of Medicine , National Institutes of Health",
+       "institution_ids": [
+        "https://openalex.org/I1299303238",
+        "https://openalex.org/I51556381"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5100611571",
+      "display_name": "Qiao Jin",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0002-1268-7239",
+      "observed_orcids": [
+       "https://orcid.org/0000-0002-1268-7239"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [],
+     "countries": [],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Qiao Jin",
+     "raw_affiliation_strings": [],
+     "raw_orcid": null,
+     "affiliations": []
+    },
+    {
+     "author_position": "middle",
+     "author": {
+      "id": "https://openalex.org/A5083081872",
+      "display_name": "Zhiyong Lu",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-9998-916X",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9998-916X",
+       "https://orcid.org/0000-0002-8301-9553"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1299303238",
+       "display_name": "National Institutes of Health",
+       "ror": "https://ror.org/01cwqze88",
+       "country_code": "US",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I1299022934",
+        "https://openalex.org/I1299303238"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I51556381",
+       "display_name": "University of Virginia",
+       "ror": "https://ror.org/0153tk833",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I51556381"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Zhiyong Lu",
+     "raw_affiliation_strings": [
+      "Univeristy of Virginia ♡ National Library of Medicine , National Institutes of Health"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Univeristy of Virginia ♡ National Library of Medicine , National Institutes of Health",
+       "institution_ids": [
+        "https://openalex.org/I1299303238",
+        "https://openalex.org/I51556381"
+       ]
+      }
+     ]
+    },
+    {
+     "author_position": "last",
+     "author": {
+      "id": "https://openalex.org/A5013588572",
+      "display_name": "Aidong Zhang",
+      "type": null,
+      "orcid": "https://orcid.org/0000-0001-9723-3246",
+      "observed_orcids": [
+       "https://orcid.org/0000-0001-9723-3246"
+      ]
+     },
+     "acted_on_behalf_of": [],
+     "institutions": [
+      {
+       "id": "https://openalex.org/I1299303238",
+       "display_name": "National Institutes of Health",
+       "ror": "https://ror.org/01cwqze88",
+       "country_code": "US",
+       "type": "government",
+       "lineage": [
+        "https://openalex.org/I1299022934",
+        "https://openalex.org/I1299303238"
+       ]
+      },
+      {
+       "id": "https://openalex.org/I51556381",
+       "display_name": "University of Virginia",
+       "ror": "https://ror.org/0153tk833",
+       "country_code": "US",
+       "type": "education",
+       "lineage": [
+        "https://openalex.org/I51556381"
+       ]
+      }
+     ],
+     "countries": [
+      "US"
+     ],
+     "is_corresponding": false,
+     "contributor_roles": [],
+     "raw_author_name": "Aidong Zhang",
+     "raw_affiliation_strings": [
+      "Univeristy of Virginia ♡ National Library of Medicine , National Institutes of Health"
+     ],
+     "raw_orcid": null,
+     "affiliations": [
+      {
+       "raw_affiliation_string": "Univeristy of Virginia ♡ National Library of Medicine , National Institutes of Health",
+       "institution_ids": [
+        "https://openalex.org/I1299303238",
+        "https://openalex.org/I51556381"
+       ]
+      }
+     ]
+    }
+   ],
+   "primary_location": {
+    "id": "doi:10.18653/v1/2024.findings-acl.372",
+    "doi": "https://doi.org/10.18653/v1/2024.findings-acl.372",
+    "is_oa": true,
+    "landing_page_url": "https://doi.org/10.18653/v1/2024.findings-acl.372",
+    "pdf_url": "https://aclanthology.org/2024.findings-acl.372.pdf",
+    "source": {
+     "id": "https://openalex.org/S4363605144",
+     "display_name": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+     "issn_l": null,
+     "issn": null,
+     "is_oa": false,
+     "is_in_doaj": false,
+     "is_core": false,
+     "is_suspected_hijacked": false,
+     "listed_in": [],
+     "host_organization": "https://openalex.org/P4310320244",
+     "host_organization_name": "Association for Computational Linguistics",
+     "host_organization_lineage": [
+      "https://openalex.org/P4310320244"
+     ],
+     "host_organization_lineage_names": [
+      "Association for Computational Linguistics"
+     ],
+     "type": "conference"
+    },
+    "license": "cc-by",
+    "license_id": "https://openalex.org/licenses/cc-by",
+    "version": "publishedVersion",
+    "is_accepted": true,
+    "is_published": true,
+    "raw_source_name": "Findings of the Association for Computational Linguistics ACL 2024",
+    "raw_type": "proceedings-article"
+   },
+   "abstract_inverted_index": {
+    "While": [
+     0
+    ],
+    "large": [
+     1
+    ],
+    "language": [
+     2
+    ],
+    "models": [
+     3
+    ],
+    "(LLMs)": [
+     4
+    ],
+    "have": [
+     5
+    ],
+    "achieved": [
+     6
+    ],
+    "state-of-the-art": [
+     7
+    ],
+    "performance": [
+     8,
+     139
+    ],
+    "on": [
+     9,
+     103
+    ],
+    "a": [
+     10,
+     32,
+     41,
+     52,
+     80,
+     166
+    ],
+    "wide": [
+     11
+    ],
+    "range": [
+     12
+    ],
+    "of": [
+     13,
+     54,
+     106,
+     126,
+     140,
+     152
+    ],
+    "medical": [
+     14,
+     64,
+     88,
+     154,
+     175
+    ],
+    "question": [
+     15
+    ],
+    "answering": [
+     16
+    ],
+    "(QA)": [
+     17
+    ],
+    "tasks,": [
+     18
+    ],
+    "they": [
+     19
+    ],
+    "still": [
+     20
+    ],
+    "face": [
+     21
+    ],
+    "challenges": [
+     22
+    ],
+    "with": [
+     23,
+     97
+    ],
+    "hallucinations": [
+     24
+    ],
+    "and": [
+     25,
+     35,
+     49,
+     110,
+     142,
+     156,
+     170
+    ],
+    "outdated": [
+     26
+    ],
+    "knowledge.": [
+     27
+    ],
+    "Retrieval-augmented": [
+     28
+    ],
+    "generation": [
+     29
+    ],
+    "(RAG)": [
+     30
+    ],
+    "is": [
+     31,
+     51
+    ],
+    "promising": [
+     33
+    ],
+    "solution": [
+     34
+    ],
+    "has": [
+     36
+    ],
+    "been": [
+     37
+    ],
+    "widely": [
+     38
+    ],
+    "adopted.": [
+     39
+    ],
+    "However,": [
+     40
+    ],
+    "RAG": [
+     42,
+     60,
+     189
+    ],
+    "system": [
+     43
+    ],
+    "can": [
+     44,
+     182
+    ],
+    "involve": [
+     45
+    ],
+    "multiple": [
+     46
+    ],
+    "flexible": [
+     47
+    ],
+    "components,": [
+     48
+    ],
+    "there": [
+     50
+    ],
+    "lack": [
+     53
+    ],
+    "best": [
+     55,
+     160
+    ],
+    "practices": [
+     56
+    ],
+    "regarding": [
+     57
+    ],
+    "the": [
+     58,
+     73,
+     114,
+     124,
+     138,
+     150,
+     159,
+     171
+    ],
+    "optimal": [
+     59
+    ],
+    "setting": [
+     61
+    ],
+    "for": [
+     62,
+     187,
+     191
+    ],
+    "various": [
+     63,
+     153
+    ],
+    "purposes.": [
+     65
+    ],
+    "To": [
+     66
+    ],
+    "systematically": [
+     67
+    ],
+    "evaluate": [
+     68
+    ],
+    "such": [
+     69
+    ],
+    "systems,": [
+     70
+    ],
+    "we": [
+     71,
+     93,
+     164
+    ],
+    "propose": [
+     72
+    ],
+    "Medical": [
+     74
+    ],
+    "Information": [
+     75
+    ],
+    "Retrieval-Augmented": [
+     76
+    ],
+    "Generation": [
+     77
+    ],
+    "Evaluation": [
+     78
+    ],
+    "(MIRAGE),": [
+     79
+    ],
+    "first-of-its-kind": [
+     81
+    ],
+    "benchmark": [
+     82
+    ],
+    "including": [
+     83
+    ],
+    "7,663": [
+     84
+    ],
+    "questions": [
+     85
+    ],
+    "from": [
+     86
+    ],
+    "five": [
+     87
+    ],
+    "QA": [
+     89
+    ],
+    "datasets.": [
+     90
+    ],
+    "Using": [
+     91
+    ],
+    "MIRAGE,": [
+     92
+    ],
+    "conducted": [
+     94
+    ],
+    "large-scale": [
+     95
+    ],
+    "experiments": [
+     96
+    ],
+    "over": [
+     98,
+     134
+    ],
+    "1.8": [
+     99
+    ],
+    "trillion": [
+     100
+    ],
+    "prompt": [
+     101
+    ],
+    "tokens": [
+     102
+    ],
+    "41": [
+     104
+    ],
+    "combinations": [
+     105
+    ],
+    "different": [
+     107,
+     128
+    ],
+    "corpora,": [
+     108
+    ],
+    "retrievers,": [
+     109
+    ],
+    "backbone": [
+     111
+    ],
+    "LLMs": [
+     112,
+     129
+    ],
+    "through": [
+     113
+    ],
+    "MedRAG": [
+     115,
+     122
+    ],
+    "toolkit": [
+     116
+    ],
+    "introduced": [
+     117
+    ],
+    "in": [
+     118,
+     174
+    ],
+    "this": [
+     119
+    ],
+    "work.": [
+     120
+    ],
+    "Overall,": [
+     121
+    ],
+    "improves": [
+     123
+    ],
+    "accuracy": [
+     125
+    ],
+    "six": [
+     127
+    ],
+    "by": [
+     130
+    ],
+    "up": [
+     131
+    ],
+    "to": [
+     132,
+     144
+    ],
+    "18%": [
+     133
+    ],
+    "chain-of-thought": [
+     135
+    ],
+    "prompting,": [
+     136
+    ],
+    "elevating": [
+     137
+    ],
+    "GPT-3.5": [
+     141
+    ],
+    "Mixtral": [
+     143
+    ],
+    "GPT-4-level.": [
+     145
+    ],
+    "Our": [
+     146
+    ],
+    "results": [
+     147
+    ],
+    "show": [
+     148
+    ],
+    "that": [
+     149
+    ],
+    "combination": [
+     151
+    ],
+    "corpora": [
+     155
+    ],
+    "retrievers": [
+     157
+    ],
+    "achieves": [
+     158
+    ],
+    "performance.": [
+     161
+    ],
+    "In": [
+     162
+    ],
+    "addition,": [
+     163
+    ],
+    "discovered": [
+     165
+    ],
+    "log-linear": [
+     167
+    ],
+    "scaling": [
+     168
+    ],
+    "property": [
+     169
+    ],
+    "“lost-in-the-middle”": [
+     172
+    ],
+    "effects": [
+     173
+    ],
+    "RAG.": [
+     176
+    ],
+    "We": [
+     177
+    ],
+    "believe": [
+     178
+    ],
+    "our": [
+     179
+    ],
+    "comprehensive": [
+     180
+    ],
+    "evaluations": [
+     181
+    ],
+    "serve": [
+     183
+    ],
+    "as": [
+     184
+    ],
+    "practical": [
+     185
+    ],
+    "guidelines": [
+     186
+    ],
+    "implementing": [
+     188
+    ],
+    "systems": [
+     190
+    ],
+    "medicine.": [
+     192
+    ]
+   },
+   "type": "conference-paper",
+   "ids": {
+    "openalex": "https://openalex.org/W4402670290",
+    "doi": "https://doi.org/10.18653/v1/2024.findings-acl.372",
+    "arxiv": "https://arxiv.org/abs/2402.13178"
+   },
+   "concepts": [
+    {
+     "id": "https://openalex.org/C86251818",
+     "wikidata": "https://www.wikidata.org/wiki/Q816754",
+     "display_name": "Benchmarking",
+     "level": 2,
+     "score": 0.8814105987548828
+    },
+    {
+     "id": "https://openalex.org/C41008148",
+     "wikidata": "https://www.wikidata.org/wiki/Q21198",
+     "display_name": "Computer science",
+     "level": 0,
+     "score": 0.6794315576553345
+    },
+    {
+     "id": "https://openalex.org/C23123220",
+     "wikidata": "https://www.wikidata.org/wiki/Q816826",
+     "display_name": "Information retrieval",
+     "level": 1,
+     "score": 0.46957728266716003
+    },
+    {
+     "id": "https://openalex.org/C154945302",
+     "wikidata": "https://www.wikidata.org/wiki/Q11660",
+     "display_name": "Artificial intelligence",
+     "level": 1,
+     "score": 0.36972835659980774
+    },
+    {
+     "id": "https://openalex.org/C204321447",
+     "wikidata": "https://www.wikidata.org/wiki/Q30642",
+     "display_name": "Natural language processing",
+     "level": 1,
+     "score": 0.33276742696762085
+    },
+    {
+     "id": "https://openalex.org/C144133560",
+     "wikidata": "https://www.wikidata.org/wiki/Q4830453",
+     "display_name": "Business",
+     "level": 0,
+     "score": 0.06118345260620117
+    },
+    {
+     "id": "https://openalex.org/C162853370",
+     "wikidata": "https://www.wikidata.org/wiki/Q39809",
+     "display_name": "Marketing",
+     "level": 1,
+     "score": 0.0
+    }
+   ]
+  }
+ ],
+ "group_by": []
+}

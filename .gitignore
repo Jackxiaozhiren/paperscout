@@ -1,0 +1,36 @@
+# Python build artefacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+
+# Local interpreters
+/.venv/
+/venv/
+
+# Tool caches
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# PaperScout runtime artefacts: the library, its cache and generated dossiers
+/paperscout-mcp/
+*.duckdb
+*.duckdb.wal
+/output/
+
+# Local corpora are user data, not source. Point PAPERSCOUT_LOCAL_DATA_DIR at one;
+# never commit it -- a full ICLR corpus is measured in gigabytes.
+/data/
+
+# Secrets and machine-local configuration
+.env
+.env.*
+*.pem
+
+# macOS
+.DS_Store
+
+# Library release: CI resolves dependencies from the ranges declared in pyproject.toml
+uv.lock

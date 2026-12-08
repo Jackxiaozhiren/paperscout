@@ -1,0 +1,77 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "paperscout"
+version = "0.1.0"
+description = "Kill-first literature scouting, collision falsification and research-path planning for AI/ML researchers."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "PaperScout contributors" }]
+keywords = ["literature-review", "novelty-audit", "openalex", "arxiv", "openreview", "prisma", "mcp"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "pydantic>=2.7",
+  "httpx>=0.27",
+  "duckdb>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.11"]
+
+[project.urls]
+Homepage = "https://github.com/Jackxiaozhiren/paperscout"
+Repository = "https://github.com/Jackxiaozhiren/paperscout"
+Issues = "https://github.com/Jackxiaozhiren/paperscout/issues"
+
+[project.scripts]
+paperscout = "paperscout.cli:main"
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+addopts = "-ra"
+testpaths = ["tests"]
+filterwarnings = ["error::DeprecationWarning:paperscout.*"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/paperscout"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/paperscout", "tests", "tools", "README.md", "LICENSE", "pyproject.toml"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "C4", "SIM", "RUF", "PTH"]
+# RUF001: en dashes and multiplication signs are intentional typography in the
+# user-facing report/CLI text ("2020–2024", "Method × Flaw"), not ambiguous code.
+ignore = ["E501", "RUF001"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B011"]
+
+[tool.mypy]
+python_version = "3.10"
+mypy_path = "src"
+files = ["src/paperscout"]
+strict = true
+warn_unreachable = true
+pretty = true
+ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+module = ["duckdb.*"]
+ignore_missing_imports = true
